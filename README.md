@@ -1,16 +1,16 @@
 <div align="center">
-  <a href="https://raclosdev.github.io/"><img src="banner.jpg" alt="Carlos Sanz Tomero. Diseño sistemas, construyo productos. Backend con Java y Spring Boot. Cuatro proyectos con código público." width="100%"></a>
+  <a href="https://portfolio.raclos.es/"><img src="banner.jpg" alt="Carlos Sanz Tomero, backend con Java y Spring Boot: Ascension, LoopDeck, PorrApp y Portfolio Tracker en el móvil" width="100%"></a>
 
-  **[Portfolio](https://raclosdev.github.io/)** · **[LinkedIn](https://www.linkedin.com/in/carlos-sanz-tomero/)** · **[Contacto](mailto:raclosdev@gmail.com)**
+  **[Portfolio](https://portfolio.raclos.es/)** · **[LinkedIn](https://www.linkedin.com/in/carlos-sanz-tomero/)** · **[Contacto](mailto:raclosdev@gmail.com)**
 </div>
 
 Soy **Carlos Sanz Tomero**, ingeniero de software con foco en **Java, Spring Boot y backend**. Trabajo con reglas de negocio, transacciones e integraciones; en mis proyectos personales también desarrollo la interfaz y mantengo el despliegue.
 
-Estos cuatro proyectos permiten recorrer el producto y después revisar cómo está construido. Los README incluyen funcionalidades, decisiones técnicas, código relevante y puesta en marcha. Las capturas muestran la interfaz actual con datos de demostración.
+Estos cuatro proyectos permiten recorrer el producto y después revisar cómo está construido. Los README incluyen funcionalidades, decisiones técnicas, código relevante y puesta en marcha. Las capturas salen de la demo pública de cada app, la misma que puedes abrir sin registrarte.
 
 ## Ascension · entrenamiento, nutrición y seguimiento de atletas
 
-<a href="https://github.com/RaclosDev/ascension-tracker"><img src="projects/ascension.jpg" alt="Ascension: entrenamiento en curso, espacio de entrenador y diario de nutrición" width="100%"></a>
+<a href="https://github.com/RaclosDev/ascension-tracker"><img src="projects/ascension.jpg" alt="Ascension: inicio del atleta con su peso, revisión semanal del entrenador con sus alumnos y resumen de entrenos" width="100%"></a>
 
 Registro de series, cargas y comidas, con un **espacio de entrenador** para gestionar atletas, seguimientos semanales y planes. Incluye estimación nutricional por foto con Gemini y acceso con Google, correo o passkeys.
 
@@ -18,11 +18,11 @@ Registro de series, cargas y comidas, con un **espacio de entrenador** para gest
 
 `Java 21` · `Spring Boot` · `React 19` · `TypeScript` · `PostgreSQL` · `PWA`
 
-**[Abrir Ascension](https://ascension.raclos.es)** · [Código y recorrido](https://github.com/RaclosDev/ascension-tracker) · [Arquitectura](https://github.com/RaclosDev/ascension-tracker/blob/main/docs/arquitectura.md)
+**[Probar la demo](https://ascension.raclos.es/demo)** · [Código y recorrido](https://github.com/RaclosDev/ascension-tracker) · [Arquitectura](https://github.com/RaclosDev/ascension-tracker/blob/main/docs/arquitectura.md)
 
 ## LoopDeck · estudiar con continuidad
 
-<a href="https://github.com/RaclosDev/loopdeck"><img src="projects/loopdeck.jpg" alt="LoopDeck: biblioteca de mazos, repaso de tarjetas y centro de estudio" width="100%"></a>
+<a href="https://github.com/RaclosDev/loopdeck"><img src="projects/loopdeck.jpg" alt="LoopDeck: mazos pendientes, centro de estudio de un mazo y repaso de una tarjeta" width="100%"></a>
 
 Flashcards con repetición espaciada **FSRS-5**, apuntes DOCX, tests y tutor con IA contextualizado por mazo. El estudio, los apuntes y el repaso comparten un mismo espacio.
 
@@ -30,13 +30,13 @@ Flashcards con repetición espaciada **FSRS-5**, apuntes DOCX, tests y tutor con
 
 `Java 21` · `Spring Boot` · `React 19` · `TypeScript` · `PostgreSQL` · `Playwright`
 
-**[Abrir LoopDeck](https://loopdeck.raclos.es)** · [Código y recorrido](https://github.com/RaclosDev/loopdeck) · [Arquitectura](https://github.com/RaclosDev/loopdeck/blob/main/docs/arquitectura.md)
+**[Probar la demo](https://loopdeck.raclos.es/demo)** · [Código y recorrido](https://github.com/RaclosDev/loopdeck) · [Arquitectura](https://github.com/RaclosDev/loopdeck/blob/main/docs/arquitectura.md)
 
 ## PorrApp · ligas, predicciones y torneos
 
-<a href="https://github.com/RaclosDev/porrApp"><img src="projects/porrapp.jpg" alt="PorrApp: predicciones por jornada, clasificación de una liga y cuadro de eliminatorias" width="100%"></a>
+<a href="https://github.com/RaclosDev/porrApp"><img src="projects/porrapp.jpg" alt="PorrApp: liga de LaLiga con la jornada, podio de la porra del Mundial y torneo de póker de la peña" width="100%"></a>
 
-Ligas privadas, predicciones deportivas por jornada y competiciones propias. Además del fútbol, contempla otros deportes y esports, **ligas de póker** con reloj de ciegas y estadísticas, y marcadores de juegos de mesa. La demo pública se puede recorrer sin registro.
+Ligas privadas con predicciones por jornada: LaLiga, el Mundial con su cuadro hasta la final, veladas de UFC y competiciones propias. Además incluye **ligas de póker** con reloj de ciegas y estadísticas, y marcadores de juegos de mesa. La demo pública se puede recorrer sin registro.
 
 **Para revisar en el código:** cálculo de puntos en el backend, formatos de competición, cierre de predicciones y actualización del ranking por WebSocket.
 
@@ -46,7 +46,7 @@ Ligas privadas, predicciones deportivas por jornada y competiciones propias. Ade
 
 ## Portfolio Tracker · de la vigilancia a la cartera
 
-<a href="https://github.com/RaclosDev/portfolio-tracker"><img src="projects/portfolio-tracker.jpg" alt="Portfolio Tracker en escritorio: lista de vigilancia con niveles de compra y resumen de una cartera ficticia" width="100%"></a>
+<a href="https://github.com/RaclosDev/portfolio-tracker"><img src="projects/portfolio-tracker.jpg" alt="Portfolio Tracker en escritorio: lista de vigilancia con niveles de compra y gráfica de velas de NVIDIA con tus precios" width="100%"></a>
 
 Listas de vigilancia de acciones, ETF y fondos, niveles de compra y una cartera calculada desde compras, ventas, dividendos y traspasos. Incluye buscador por nombre o ISIN, avisos push, importación de Excel, tema oscuro y copias de seguridad. La **demo pública** se recorre sin registro, con una cartera ficticia.
 
@@ -62,4 +62,4 @@ Parto del problema de uso y llevo las reglas al backend: validación, permisos, 
 
 Mi experiencia profesional está centrada en backend, microservicios e infraestructura financiera. Estos repositorios muestran además mi trabajo de producto: desde el modelo de datos hasta una interfaz que se puede utilizar en el móvil.
 
-[Ver el portfolio completo](https://raclosdev.github.io/) · [Hablemos por LinkedIn](https://www.linkedin.com/in/carlos-sanz-tomero/) · [raclosdev@gmail.com](mailto:raclosdev@gmail.com)
+[Ver el portfolio y probar las demos](https://portfolio.raclos.es/) · [Hablemos por LinkedIn](https://www.linkedin.com/in/carlos-sanz-tomero/) · [raclosdev@gmail.com](mailto:raclosdev@gmail.com)
