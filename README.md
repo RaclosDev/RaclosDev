@@ -10,7 +10,7 @@ Estos cuatro proyectos permiten recorrer el producto y después revisar cómo es
 
 ## Ascension · entrenamiento, nutrición y seguimiento de atletas
 
-<a href="https://github.com/RaclosDev/ascension-tracker"><img src="projects/ascension.jpg" alt="Ascension: inicio del atleta con su peso, revisión semanal del entrenador con sus alumnos y resumen de entrenos" width="100%"></a>
+<a href="https://github.com/RaclosDev/ascension-tracker"><img src="projects/ascension.jpg" alt="Ascension: revisión semanal del entrenador con sus alumnos, inicio del atleta con su peso y resumen de entrenos" width="100%"></a>
 
 Registro de series, cargas y comidas, con un **espacio de entrenador** para gestionar atletas, seguimientos semanales y planes. Incluye estimación nutricional por foto con Gemini y acceso con Google, correo o passkeys.
 
@@ -34,7 +34,7 @@ Flashcards con repetición espaciada **FSRS-5**, apuntes DOCX, tests y tutor con
 
 ## PorrApp · ligas, predicciones y torneos
 
-<a href="https://github.com/RaclosDev/porrApp"><img src="projects/porrapp.jpg" alt="PorrApp: liga de LaLiga con la jornada, podio de la porra del Mundial y torneo de póker de la peña" width="100%"></a>
+<a href="https://github.com/RaclosDev/porrApp"><img src="projects/porrapp.jpg" alt="PorrApp: liga de LaLiga con la jornada, clasificación con el podio y torneo de póker de la peña" width="100%"></a>
 
 Ligas privadas con predicciones por jornada: LaLiga, el Mundial con su cuadro hasta la final, veladas de UFC y competiciones propias. Además incluye **ligas de póker** con reloj de ciegas y estadísticas, y marcadores de juegos de mesa. La demo pública se puede recorrer sin registro.
 

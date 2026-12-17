@@ -9,27 +9,27 @@ const require = createRequire(
 const { chromium } = require("@playwright/test");
 const root = new URL("../", import.meta.url);
 
-// Colores de las landings actuales: fondo casi negro y un acento por app.
+// Colores de marca de siempre: tinta #101827, crema #f2ecd9 y un acento claro por app.
 const projects = [
   {
     id: "ascension",
     icon: "ascension",
     name: "ASCENSION",
     label: "Ascension",
-    accent: "#5ab6cc",
+    accent: "#8bc7d8",
     title: "Deja de adivinar.<br><em>Empieza a progresar.</em>",
     description:
       "Entreno, comidas, peso y pasos en una sola app. Y un espacio de entrenador para seguir a cada alumno semana a semana.",
     tags: ["Spring Boot", "PostgreSQL", "Passkeys", "Gemini", "IndexedDB", "PWA"],
     url: "ASCENSION.RACLOS.ES",
-    screens: ["ascension-dashboard", "ascension-coach", "ascension-workout"],
+    screens: ["ascension-coach", "ascension-dashboard", "ascension-workout"],
   },
   {
     id: "loopdeck",
     icon: "loopdeck",
     name: "LOOPDECK",
     label: "LoopDeck",
-    accent: "#48b4c4",
+    accent: "#cebbf0",
     title: "Deja de empollar.<br><em>Empieza a recordar.</em>",
     description:
       "Flashcards, apuntes y tests. Cada tarjeta vuelve justo antes de que la olvides, con repetición espaciada FSRS-5 y tutor con IA.",
@@ -42,20 +42,20 @@ const projects = [
     icon: "porrapp",
     name: "PORRAPP",
     label: "PorrApp",
-    accent: "#f5b324",
+    accent: "#45c9c3",
     title: "Tu liga.<br>Tus reglas.<br><em>Cada jornada cuenta.</em>",
     description:
       "Porras de LaLiga, el Mundial y UFC, y ligas de póker con reloj de ciegas. Clasificaciones en directo y cuadros hasta la final.",
     tags: ["Spring Boot", "PostgreSQL", "WebSocket", "TypeScript", "PWA", "Docker"],
     url: "PORRAPP.APP",
-    screens: ["porrapp-league", "porrapp-mundial", "porrapp-poker"],
+    screens: ["porrapp-league", "porrapp-ranking", "porrapp-poker"],
   },
   {
     id: "portfolio-tracker",
     icon: "portfolio",
     name: "PORTFOLIO TRACKER",
     label: "Portfolio Tracker",
-    accent: "#3ac8b4",
+    accent: "#8bd2b9",
     title: "Ponle precio a<br><em>tus próximas compras.</em>",
     description:
       "Acciones, ETF y fondos con hasta tres precios de compra por valor. Gráficas de velas, cartera desde tus operaciones y renta con lotes FIFO.",
@@ -74,39 +74,39 @@ const fonts =
   '<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">';
 const style = `<style>
 *{box-sizing:border-box}html,body{margin:0;overflow:hidden}
-body{font-family:Inter,sans-serif;background:#0b0c0f;color:#f3f4f6}
-.card{width:1600px;height:800px;position:relative;overflow:hidden;background:radial-gradient(ellipse 60% 70% at 78% 45%,color-mix(in oklch,var(--accent) 16%,transparent),transparent 70%),#0b0c0f}
+body{font-family:Inter,sans-serif;background:#101827;color:#f2ecd9}
+.card{width:1600px;height:800px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 90% 20%,#19344880,transparent 60%),#101827}
 .copy{position:absolute;left:76px;top:92px;width:640px}
 .brand{display:flex;align-items:center;gap:18px;margin:0 0 34px}
 .brand img{width:64px;height:64px;border-radius:15px;box-shadow:0 0 0 1px #ffffff26}
-.brand p{margin:0;font-size:15px;font-weight:800;letter-spacing:3px;color:#9aa0aa}
-.brand p b{display:block;font-family:Anton,sans-serif;font-weight:400;font-size:30px;letter-spacing:1px;color:#fff}
-h1{font-family:Anton,sans-serif;font-size:66px;font-weight:400;line-height:1.1;text-transform:uppercase;margin:0 0 26px;color:#fff}
+.brand p{margin:0;font-size:15px;font-weight:800;letter-spacing:3px;color:var(--accent)}
+.brand p b{display:block;font-family:Anton,sans-serif;font-weight:400;font-size:30px;letter-spacing:1px;color:#f2ecd9}
+h1{font-family:Anton,sans-serif;font-size:66px;font-weight:400;line-height:1.1;text-transform:uppercase;margin:0 0 26px;color:#f2ecd9}
 em{font-style:normal;color:var(--accent)}
-.description{max-width:600px;font-size:23px;line-height:1.55;color:#b9bec8;margin:0 0 30px}
+.description{max-width:600px;font-size:23px;line-height:1.55;color:#d2d5dc;margin:0 0 30px}
 .tags{display:flex;gap:10px;flex-wrap:wrap;max-width:620px}
-.tags span{padding:9px 16px;border:1px solid #ffffff2e;border-radius:28px;background:#ffffff0a;font-size:16px;font-weight:600;color:#e5e7eb}
+.tags span{padding:9px 16px;border:1px solid #697180;border-radius:28px;background:#ffffff08;font-size:16px;font-weight:600;color:#f2ecd9}
 .phones{position:absolute;left:770px;top:66px;width:790px;height:690px}
-.phone{position:absolute;top:56px;width:280px;aspect-ratio:402/874;padding:8px;border-radius:40px;background:#000;box-shadow:0 0 0 1.5px #ffffff2e,0 40px 70px -20px #000}
+.phone{position:absolute;top:56px;width:280px;aspect-ratio:402/874;padding:8px;border-radius:40px;background:#090d13;box-shadow:0 25px 35px #0006,0 0 0 2px #303643}
 .phone img{display:block;width:100%;height:100%;border-radius:32px;object-fit:cover;object-position:top}
 .phone:nth-child(1){left:0;transform:rotate(-7deg);z-index:1}
 .phone:nth-child(2){left:255px;top:0;z-index:3}
 .phone:nth-child(3){left:510px;transform:rotate(7deg);z-index:2}
 .windows{position:absolute;left:760px;top:70px;width:800px;height:680px}
-.window{position:absolute;width:660px;aspect-ratio:16/10;padding:7px;border-radius:16px;background:#000;box-shadow:0 0 0 1.5px #ffffff2e,0 40px 70px -20px #000}
+.window{position:absolute;width:660px;aspect-ratio:16/10;padding:7px;border-radius:16px;background:#090d13;box-shadow:0 25px 35px #0006,0 0 0 2px #303643}
 .window img{display:block;width:100%;height:100%;border-radius:10px;object-fit:cover;object-position:top left}
 .window:nth-child(1){left:0;top:20px;z-index:1}
 .window:nth-child(2){left:140px;top:260px;z-index:2}
-.foot{position:absolute;left:78px;bottom:34px;margin:0;font-size:13px;font-weight:600;letter-spacing:1.5px;color:#8b919c}
+.foot{position:absolute;left:78px;bottom:34px;margin:0;font-size:13px;font-weight:600;letter-spacing:1.5px;color:#9fa8b8}
 .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--accent);margin-right:10px;vertical-align:1px}
-/* Banner del perfil e imagen social: el lenguaje de portfolio.raclos.es (grafito y amarillo). */
-.banner{--accent:#fbbf24;background:radial-gradient(ellipse 55% 75% at 82% 50%,#fbbf2424,transparent 70%),#14161b}
+/* Banner del perfil, imagen social y LinkedIn: misma tinta y crema, acento petróleo claro. */
+.banner{--accent:#8bc7d8}
 .banner .copy{top:110px;width:800px}
 .eyebrow{margin:0 0 30px;font-size:18px;font-weight:800;letter-spacing:3px;color:var(--accent)}
 .banner h1{font-size:80px;line-height:1.06}
 .banner .description{font-size:25px;max-width:700px}
 .apps{display:flex;gap:14px;flex-wrap:wrap}
-.apps span{display:flex;align-items:center;gap:10px;padding:7px 16px 7px 7px;border-radius:14px;background:#ffffff0d;box-shadow:0 0 0 1px #ffffff21;font-size:17px;font-weight:700}
+.apps span{display:flex;align-items:center;gap:10px;padding:7px 16px 7px 7px;border-radius:14px;background:#ffffff08;box-shadow:0 0 0 1px #697180;font-size:17px;font-weight:700}
 .apps img{width:34px;height:34px;border-radius:9px}
 .fan{position:absolute;left:880px;top:90px;width:680px;height:640px}
 .fan .phone{width:230px;top:40px}
@@ -115,7 +115,7 @@ em{font-style:normal;color:var(--accent)}
 .fan .phone:nth-child(3){left:300px;top:20px;transform:rotate(4deg);z-index:3}
 .fan .phone:nth-child(4){left:450px;top:80px;transform:rotate(11deg);z-index:4}
 /* LinkedIn, 1584 × 396: la foto de perfil tapa el cuarto inferior izquierdo, así que el texto empieza más a la derecha. */
-.li{--accent:#fbbf24;width:1584px;height:396px;position:relative;overflow:hidden;background:radial-gradient(ellipse 45% 110% at 85% 60%,#fbbf242e,transparent 70%),#14161b}
+.li{--accent:#8bc7d8;width:1584px;height:396px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 90% 20%,#19344880,transparent 60%),#101827}
 .li .copy{left:430px;top:54px;width:660px}
 .li .eyebrow{margin:0 0 14px;font-size:14px;letter-spacing:2.6px}
 .li h1{font-size:58px;line-height:1.02;margin:0 0 20px}
@@ -168,7 +168,7 @@ try {
   ).join("");
   const fan = (
     await Promise.all(
-      ["ascension-coach", "porrapp-mundial", "loopdeck-decks", "portfolio-mobile"].map(
+      ["ascension-dashboard", "porrapp-league", "loopdeck-decks", "portfolio-mobile"].map(
         async (s) => `<div class="phone"><img src="${await screen(s)}" alt=""></div>`,
       ),
     )
